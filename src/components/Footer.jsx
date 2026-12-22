@@ -18,6 +18,7 @@ const navLinks = [
   'Home',
   'About',
   'Skills',
+  'Education',
   'Projects',
   'Contact',
 ]

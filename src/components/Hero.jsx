@@ -174,7 +174,7 @@ export default function Hero() {
                 y: -3,
               }}
               whileTap={{ scale: 0.96 }}
-              href="/assets/Sagar_Kate_Resume.pdf"
+              href="/assets/Sagar_Kate_9890824905.pdf"
               download
               className="group px-8 py-4 rounded-2xl border border-white/10 bg-white/5 backdrop-blur-2xl hover:bg-white/10 transition-all duration-300 text-white flex items-center gap-3"
             >
@@ -293,7 +293,7 @@ export default function Hero() {
                   <motion.img
                     whileHover={{ scale: 1.05 }}
                     transition={{ duration: 0.5 }}
-                    src="/Images/sk_myphoto.jpeg"
+                    src="/Images/Sagar_Kate_Linkedin.jpeg"
                     alt="Profile"
                     className="
                       w-[320px]
